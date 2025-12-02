@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/MES.iml" filepath="$PROJECT_DIR$/.idea/MES.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-admin/ktg-admin.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-admin/ktg-admin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-common/ktg-common.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-common/ktg-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-framework/ktg-framework.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-framework/ktg-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-generator/ktg-generator.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-generator/ktg-generator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-mes/ktg-mes.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-mes/ktg-mes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-quartz/ktg-quartz.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-quartz/ktg-quartz.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/ktg-mes-master/ktg-system/ktg-system.iml" filepath="$PROJECT_DIR$/backend/ktg-mes-master/ktg-system/ktg-system.iml" />
+    </modules>
+  </component>
+</project>

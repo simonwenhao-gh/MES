@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.pro_workorder;\":*)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"SHOW TABLES LIKE ''md_%'';\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_unit_measure;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_item_type;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_item;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_product_bom;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"SELECT COUNT(*) as count FROM messys.md_unit_measure;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"SELECT COUNT(*) as count FROM messys.md_item;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_vendor;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.md_workshop;\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"SHOW TABLES LIKE ''wm_%'';\" messys)",
+      "Bash(mysql -u root -pmijiajie20040820 -e \"DESC messys.wm_warehouse;\" messys)",
+      "Bash(mysql:*)",
+      "Bash(find:*)",
+      "Bash(comm:*)",
+      "Bash(mkdir:*)",
+      "Bash(done)",
+      "Bash(timeout 30 tail:*)",
+      "Bash(npm run build:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(taskkill:*)",
+      "Bash(mvn clean package:*)",
+      "Bash(mvn package:*)",
+      "Bash(mvn install:*)",
+      "Bash(mvn clean compile:*)",
+      "Bash(cat:*)",
+      "Bash(mvn compile:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(jps -l:*)",
+      "Bash(start \"MES后端服务\" java -jar target/ktg-admin.jar)",
+      "Bash(npm run build:prod:*)",
+      "Bash(xcopy:*)",
+      "Bash(robocopy:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
